@@ -1,0 +1,9 @@
+{
+  "database": {
+    "host": "${DB_HOST:-localhost}",
+    "port": "${DB_PORT:-5432}",
+    "name": "myapp_${NODE_ENV:-development}"
+  },
+  "debug": "${DEBUG_MODE:-true}",
+  "optional": "${OPTIONAL_VAR}"
+}
